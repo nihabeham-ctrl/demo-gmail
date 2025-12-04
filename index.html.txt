@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Demo — Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+
+  <div id="welcomeOverlay" class="overlay">
+    <div class="welcome-card">
+      <h1>Welcome</h1>
+      <p>Study demo — please read the safety note below.</p>
+    </div>
+  </div>
+
+  <main class="container">
+    <h1 class="title">Demo Login (Study only)</h1>
+
+    <form id="loginForm" autocomplete="off" class="card form-card">
+      <label for="email">Email (Gmail):</label>
+      <input id="email" name="email" type="email" placeholder="someone@gmail.com" required />
+
+      <label for="password">Password:</label>
+      <input id="password" name="password" type="password" placeholder="Enter password" required />
+
+      <div class="row">
+        <a href="#" id="forgotLink" class="forgot">Forgot?</a>
+      </div>
+
+      <div class="row checkbox-row">
+        <label>
+          <input id="showOnPage" type="checkbox" />
+          Show entered values in Owner panel (study only)
+        </label>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <div id="userMessage" class="result" aria-live="polite"></div>
+
+    <aside id="ownerPanel" class="owner-panel">
+      <div class="owner-header">
+        <strong>Owner — Study only</strong>
+        <button id="toggleOwner" class="small-btn">Hide</button>
+      </div>
+      <div id="ownerContent" class="owner-content">
+        <p class="muted">No submissions yet.</p>
+      </div>
+    </aside>
+
+    <footer class="note">
+      <p>ipdi ellathuleum trust vekka vanam</p>
+      <p>[it always only for my study / not use for illegal usage]</p>
+      <p class="safety"><strong>Important:</strong> Do NOT type or publish real Gmail passwords here if this demo will be shared publicly.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
